@@ -1,0 +1,9 @@
+# Core reference simulator (sim/) — runs anywhere, no GNU Radio needed.
+numpy>=1.23
+scipy>=1.9
+matplotlib>=3.6
+
+# GNU Radio (flowgraphs/ and sim/gr_link.py) is NOT pip-installable.
+# Install it from your OS package manager / conda-forge, e.g.:
+#   conda install -c conda-forge gnuradio
+# or see https://wiki.gnuradio.org/index.php/InstallingGR
